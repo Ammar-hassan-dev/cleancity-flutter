@@ -1,17 +1,33 @@
-# clean_city
+# 🗑️ Clean City AI
 
-A new Flutter project.
+An AI-powered Smart Waste Management System developed to detect garbage from images and allow users to report waste with location details.
 
-## Getting Started
+## ✨ Features
 
-This project is a starting point for a Flutter application.
+- AI-based Garbage Detection
+- Complaint Registration
+- Google Maps Integration
+- Location Tracking
+- User-friendly Flutter UI
+- Backend API Integration
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Technologies
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Python
+- FastAPI
+- PostgreSQL
+- Google Maps API
+- Computer Vision
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📂 Project Structure
+
+- Flutter Mobile Application
+- FastAPI Backend
+- PostgreSQL Database
+
+## 👨‍💻 Author
+
+Ammar Hassan
+
+GitHub: https://github.com/Ammar-hassan-dev
